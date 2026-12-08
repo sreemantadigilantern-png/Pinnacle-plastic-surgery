@@ -16,7 +16,7 @@ echo "3. Placeholder images still in use"
 ls assets/img/*.svg 2>/dev/null && echo "   (replace with real WebP before launch)"
 
 echo "4. Required elements"
-for s in "noindex, follow" "Reg. No. 47670" "not medical advice" "privacy-policy" "FUE Hair Transplant in Lucknow"; do
+for s in "noindex, follow" "Reg. No. 47670" "substitute for medical advice" "privacy-policy" "FUE Hair Transplant in Lucknow"; do
   grep -q "$s" index.html && echo "   ok: $s" || { echo "   MISSING: $s"; fail=1; }
 done
 

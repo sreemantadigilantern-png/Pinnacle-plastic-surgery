@@ -21,8 +21,8 @@
 
 <main class="page">
   <div class="wrap">
-    <h1 id="ty-title">Thank you.</h1>
-    <p class="lead" id="ty-msg">The clinic will call you to confirm a consultation time. <!-- [CONFIRM] expected call-back time, e.g. "within X working hours" --></p>
+    <h1 id="ty-title">Thank you for sharing your details.</h1>
+    <p class="lead" id="ty-msg">Your enquiry has been received. The clinic team will contact you using your preferred contact method.</p>
 
     <div class="grid c2" style="margin:24px 0">
       <div class="card">
@@ -74,9 +74,6 @@
   var lead = null;
   try { lead = JSON.parse(sessionStorage.getItem("lp_lead") || "null"); } catch (e) {}
   if (lead && lead.id) {
-    if (lead.first_name) {
-      document.getElementById("ty-title").textContent = "Thank you, " + lead.first_name + ".";
-    }
     if (!lead.fired) {
       // No health details (e.g. main concern) are sent to analytics or ads.
       var evt = { event: "generate_lead", lead_id: lead.id, form_name: "hair_transplant_consultation" };

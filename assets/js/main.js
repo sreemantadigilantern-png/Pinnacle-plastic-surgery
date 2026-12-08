@@ -127,9 +127,7 @@
   var rules = {
     name: function (v) { return v.trim().length >= 2 ? "" : "Please enter your name."; },
     mobile: function (v) { return /^[6-9]\d{9}$/.test(v) ? "" : "Enter a 10-digit mobile number starting with 6, 7, 8 or 9."; },
-    city: function (v) { return v ? "" : "Please choose your city."; },
-    concern: function (v) { return v ? "" : "Please choose your main concern."; },
-    preferred_time: function (v) { return v ? "" : "Please choose a time to call."; }
+    contact_method: function (v) { return v ? "" : "Please choose how the clinic should contact you."; }
   };
   function validateField(name) {
     return setErr(name, rules[name](form.elements[name].value));
@@ -180,8 +178,9 @@
     var v = function (n) { return form.elements[n].value.trim(); };
     var payload = {
       "Lead ID": id, "Date": t.date, "Time": t.time,
-      "Name": v("name"), "Mobile": "+91" + v("mobile"), "City": v("city"),
-      "Concern": v("concern"), "Age group": v("age_group"), "Preferred call time": v("preferred_time"),
+      "Name": v("name"), "Mobile": "+91" + v("mobile"), "City": "",
+      "Concern": v("concern"), "Age group": "", "Preferred call time": "",
+      "Preferred contact method": v("contact_method"),
       "Source": attr.utm_source || (document.referrer ? "referral" : "direct"),
       "Campaign": attr.utm_campaign || "", "Keyword": attr.utm_term || "",
       "GCLID": attr.gclid || "", "Status": "", "Remarks": "",

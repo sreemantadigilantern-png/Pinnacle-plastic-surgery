@@ -18,12 +18,20 @@
 - Platform (static folder vs WordPress) and final URL `pinnaclecosmeticsurgery.com/lp/hair-transplant-lucknow/`
 - Hindi: only short Hindi lines added; confirm if a full Hindi version is wanted
 - Consultation hours apply to hair transplant consultations (Mon-Sat 6-8 PM, Sun closed)
-- Beard / eyebrow restoration is offered (card shown in "Who this is for")
+- (Resolved) Beard / eyebrow restoration is NOT offered: removed from the page and the form.
 - Session length "around 4 hours": page says "a few hours"
 - FUT stitch removal at about 10 days (stated in Risks section)
 - Typical time off work: page says the doctor advises at consultation, no number given
 - Timeline conflict: brief gives visible growth "4 to 6 months" (clinic facts) and "3-4 months / 9-12 months" (step 5). Page uses the clinic facts: "around 4 to 6 months, fuller results take longer". Doctor to confirm.
-- Thank-you page call-back time ("within X working hours"): currently no time stated
+- (Resolved) Call-back time: not stated on the thank-you page.
 - Clinic map coordinates for schema `geo`: omitted, not invented
 - Privacy: name of agency and storage provider, retention period, grievance officer
 - Location of `/thank-you`: page is at `/lp/hair-transplant-lucknow/thank-you/` (relative), not site-root `/thank-you`
+
+## Copy update (Dec 2026)
+- Page text replaced with the supplied factual patient-information copy. Confirmed by the clinic: Dr. Shree Harsh performs both FUE and FUT; no beard/eyebrow; call-back time and privacy-policy arrangements to be ignored for now (privacy policy is still a draft).
+- The supplied copy states that the paid Search campaign, its calls to action and the enquiry form need separate regulatory (NMC / legal) and Google Ads healthcare-policy clearance before activation. The form is built but should not be switched on in a live campaign until that is obtained.
+- Form fields now: Full Name, Phone Number, Preferred Contact Method, Area of Concern (optional). City, preferred call time and age group are no longer collected; those tracker columns are sent empty, and the contact method is sent as `Preferred contact method`.
+- Doctor paragraph rewritten without a gendered pronoun ("The surgeon's medical qualifications include...").
+- Hero shows the registration line as supplied (M.Ch. only); the footer still lists M.Ch. and DNB.
+- Image credits in the supplied copy (ifaas.co, hairbro.com) were not used; no images are included.

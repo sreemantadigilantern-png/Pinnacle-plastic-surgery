@@ -31,3 +31,8 @@ Method: read every line of copy on the three pages and ran a keyword search for 
 - H1 and title contain "hair transplant" and "Lucknow"; H1 mentions FUE. noindex, follow set. No pop-ups; the cookie notice is non-blocking.
 - "Main concern" is sent only to the lead endpoint, never to dataLayer / GA4 / Ads. Enhanced conversions use a SHA-256 hash of the phone number.
 - Weight: whole folder is ~110 KB before real images (target < 1.5 MB). LCP not measured with real images.
+
+## Update after copy revision
+The text now follows the supplied patient-information copy. Re-checked: no superlatives, guarantees, price hooks, offers, testimonials or comparisons; risks, "results vary", doctor registration and the educational disclaimer are present. "Will my hair transplant look natural?" is kept as a question, with an answer that states the outcome cannot be guaranteed.
+
+Status that is NOT a pass: the supplied copy notes that the paid-advertising use, the calls to action and the enquiry form still need separate NMC/legal and Google Ads healthcare-policy review. This page is a self-check only, not approval.

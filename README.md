@@ -31,7 +31,7 @@ Test attribution: `http://localhost:8000/?utm_source=google&utm_campaign=test&ut
 5. `npm run check`, then deploy the repo root (Netlify, or upload to `/lp/hair-transplant-lucknow/` on the main site).
 
 ## Lead form
-POSTs URL-encoded to `LEAD_ENDPOINT` with tracker keys `Lead ID, Date, Time, Name, Mobile, City, Concern, Age group, Preferred call time, Source, Campaign, Keyword, GCLID, Status, Remarks`, plus `lead_id, submitted_at, landing_page_url, utm_*, gclid, gbraid, wbraid, device_type, referrer, form_time_ms`. The receiving script must also email the clinic and agency inbox. On localhost with no endpoint, a valid submit logs the payload to the console; on any other host it shows an error so leads are never silently lost.
+Fields: name, phone, preferred contact method, optional area of concern. POSTs URL-encoded to `LEAD_ENDPOINT` with tracker keys `Lead ID, Date, Time, Name, Mobile, City, Concern, Age group, Preferred call time, Source, Campaign, Keyword, GCLID, Status, Remarks`, plus `lead_id, submitted_at, landing_page_url, utm_*, gclid, gbraid, wbraid, device_type, referrer, form_time_ms`. The receiving script must also email the clinic and agency inbox. On localhost with no endpoint, a valid submit logs the payload to the console; on any other host it shows an error so leads are never silently lost.
 
 ## Compliance rules for any edit
 No superlatives, guarantees, patient photos/reviews, price hooks or offers, and keep the doctor's registration number, risks, "results vary" and the medical disclaimer. See `docs/COMPLIANCE-CHECK.md`.
