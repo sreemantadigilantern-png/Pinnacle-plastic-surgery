@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you | Pinnacle Plastic Surgery, Lucknow</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F2A44">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&amp;family=Noto+Sans+Devanagari:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body style="padding-bottom:0">
+<header class="site-header">
+  <div class="wrap header-in">
+    <img src="../assets/img/logo.svg" alt="Pinnacle Plastic Surgery &amp; Women's Health Clinic" width="130" height="33">
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <h1 id="ty-title">Thank you.</h1>
+    <p class="lead" id="ty-msg">The clinic will call you to confirm a consultation time. <!-- [CONFIRM] expected call-back time, e.g. "within X working hours" --></p>
+
+    <div class="grid c2" style="margin:24px 0">
+      <div class="card">
+        <h2 style="font-size:1.1rem">Contact the clinic</h2>
+        <p><strong>Phone:</strong> <a href="tel:+918081598454" data-tel data-track="call" data-loc="thankyou">+91 80815 98454</a></p>
+        <p>Consultation hours (Dr. Shree Harsh): Monday to Saturday, 6 PM to 8 PM. Sunday closed.</p>
+        <p><a class="btn" href="https://wa.me/918081598454" data-wa data-track="whatsapp" data-loc="thankyou">WhatsApp the clinic</a></p>
+      </div>
+      <div class="card addr">
+        <h2 style="font-size:1.1rem">Address</h2>
+        <p>Pinnacle Plastic Surgery &amp; Women's Health Clinic<br>2/626 Vineet Khand, Gomti Nagar,<br>Lucknow, Uttar Pradesh 226010</p>
+      </div>
+    </div>
+    <iframe class="map" title="Map: Pinnacle Plastic Surgery, Vineet Khand, Gomti Nagar, Lucknow" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=2%2F626+Vineet+Khand%2C+Gomti+Nagar%2C+Lucknow+226010&amp;output=embed"></iframe>
+    <p class="fine" style="margin-top:20px">This page provides general information and is not medical advice. Suitability, treatment plan and results vary for each person and are decided only after an in-person consultation with the doctor. No result is guaranteed.</p>
+  </div>
+</main>
+
+<script src="../assets/js/config.js"></script>
+<script>
+(function () {
+  var C = window.LP_CONFIG || {};
+  var dl = (window.dataLayer = window.dataLayer || []);
+  function gtag() { dl.push(arguments); }
+  gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", wait_for_update: 500 });
+  try {
+    var c = localStorage.getItem("lp_consent");
+    if (c) { var v = c === "granted" ? "granted" : "denied";
+      gtag("consent", "update", { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v }); }
+  } catch (e) {}
+  if (C.GTM_ID && C.GTM_ID.indexOf("XXXX") === -1) {
+    dl.push({ "gtm.start": Date.now(), event: "gtm.js" });
+    var s = document.createElement("script"); s.async = true;
+    s.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(C.GTM_ID);
+    document.head.appendChild(s);
+  }
+  var wa = "https://wa.me/" + (C.WHATSAPP_NUMBER || "") + "?text=" + encodeURIComponent(C.WHATSAPP_TEXT || "");
+  [].forEach.call(document.querySelectorAll("[data-wa]"), function (a) { a.href = wa; a.target = "_blank"; a.rel = "noopener"; });
+  [].forEach.call(document.querySelectorAll("[data-tel]"), function (a) { a.href = "tel:" + (C.PHONE_E164 || ""); });
+  document.addEventListener("click", function (e) {
+    var el = e.target.closest("[data-track]"); if (!el) return;
+    var t = el.getAttribute("data-track");
+    var ev = t === "call" ? "click_call" : t === "whatsapp" ? "click_whatsapp" : null;
+    if (ev) dl.push({ event: ev, click_location: el.getAttribute("data-loc") || "" });
+  });
+
+  // Conversion: only when a lead was just submitted in this browser session, and only once.
+  var lead = null;
+  try { lead = JSON.parse(sessionStorage.getItem("lp_lead") || "null"); } catch (e) {}
+  if (lead && lead.id) {
+    if (lead.first_name) {
+      document.getElementById("ty-title").textContent = "Thank you, " + lead.first_name + ".";
+    }
+    if (!lead.fired) {
+      // No health details (e.g. main concern) are sent to analytics or ads.
+      var evt = { event: "generate_lead", lead_id: lead.id, form_name: "hair_transplant_consultation" };
+      if (lead.phone_hash) evt.user_data = { sha256_phone_number: lead.phone_hash }; // for enhanced conversions for leads
+      dl.push(evt);
+      lead.fired = true;
+      try { sessionStorage.setItem("lp_lead", JSON.stringify(lead)); } catch (e) {}
+    }
+  }
+})();
+</script>
+</body>
+</html>
